@@ -1,0 +1,31 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# IDE files
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Crash and temporary files
+*.stackdump
+*.bak
+*.tmp
+*.temp
+
+# ---------- フォントアセットだけ除外 ----------
+# kintore/Assets/Fonts/ 以下のファイルはGitに追加しない
+kintore/Assets/Fonts/*.asset
+
