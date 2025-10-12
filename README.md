@@ -52,11 +52,12 @@
 * 
 
 #### フレームワーク・ライブラリ・モジュール
-* 
-* 
+* uniVRM
+* Universal RP
+* MediaPipe
 
 #### デバイス
-* 
+* MacOS
 * 
 
 ### 独自技術
