@@ -1,6 +1,5 @@
 # StepMuchle
-
-[![IMAGE ALT TEXT HERE](https://jphacks.com/wp-content/uploads/2025/05/JPHACKS2025_ogp.jpg)](https://www.youtube.com/watch?v=lA9EluZugD8)
+<img width="425" height="240" alt="Image" src="https://github.com/user-attachments/assets/c5249bf4-5a95-4836-92d3-7352d1d78810" />
 
 # 筋トレ✖️Tech
 ## 筋トレ初心者でも継続できるサポートを！！
