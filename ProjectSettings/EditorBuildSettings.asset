@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/HomeScene.unity
+    guid: ae007a62e29d743c4b3a204da39e710f
+  - enabled: 0
+    path: Assets/Scenes/GameScene_Shokyuu.unity
+    guid: 2d603b2e4acb8440592ce3536440accd
+  - enabled: 1
+    path: Assets/Scenes/LogScene.unity
+    guid: 8801c7e3d7b3e4c3f89cb5f538f93de2
+  - enabled: 0
+    path: Assets/Scenes/PhotoScene.unity
+    guid: cb0bf30249b65492eb51798769e3474f
+  - enabled: 1
+    path: Assets/Scenes/ShopScene.unity
+    guid: fae18685674ed482a95c1ea7c11bc1f3
+  - enabled: 0
+    path: Assets/Scenes/GameScene_AR.unity
+    guid: 36e5a37e2f9224ad6aca48b89b022142
+  - enabled: 0
+    path: Assets/Scenes/GameScene_Camera.unity
+    guid: c49c75f6b9e1648d08f88b588b2d8ed3
+  - enabled: 1
+    path: Assets/Scenes/Pose Landmark Detection.unity
+    guid: 927caf745c48e562eaa2cda915b091b4
+  - enabled: 1
+    path: Assets/Scenes/ResultScene.unity
+    guid: c8a4197f4dfdd4a26b05fe933eac4969
+  m_configObjects:
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 3ad8a54cf9de24b81ba9920953c3867a, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 4e80ce96ebe234afeb7489f43720bdfd, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 831e667b94974404fad64e290c3723dc, type: 2}
