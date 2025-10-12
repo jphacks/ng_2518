@@ -45,7 +45,9 @@
 ### 経験値とお金の報酬
 #### 経験値によるランクアップとお金を使ったホーム画面の装飾などによる「所有力」と「成長欲」の促進が目的。
 これにより幅広いモチベーション維持のための要因に対応
-### 正しい筋トレの姿勢になる
+### 正しい筋トレの姿勢になるようにMediaPipeを利用して膝の角度や腰の曲げ具合から適切な姿勢になっていなかったら注意を受けるようにする。
+デバックでは腰の判定を入れられたので膝の角度も対応させたい。
+モチベーションの向上に直接繋がらないため後回しにしたが今後実装予定
 ## 注力したこと（こだわり等）
 * Google社の[MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide?hl=ja)を使用し、ライブメディア内に映る体の骨格を検知して特徴点を特定。
   <br>
@@ -69,7 +71,5 @@
 
 ### 独自技術
 #### ハッカソンで開発した独自機能・技術
-* MediaPipeを使用したスクワット検出
-<br>
-https://github.com/jphacks/ng_2518/blob/main/Assets/Scripts/SquatDetector.cs
-* 
+* [MediaPipeを使用したスクワット検出](https://github.com/jphacks/ng_2518/blob/main/Assets/Scripts/SquatDetector.cs)
+
