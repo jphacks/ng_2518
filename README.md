@@ -1,5 +1,5 @@
 # StepMuchle
-<img width="425" height="240" alt="Image" src="https://github.com/user-attachments/assets/c5249bf4-5a95-4836-92d3-7352d1d78810" />
+<img width="850" height="480" alt="Image" src="https://github.com/user-attachments/assets/c5249bf4-5a95-4836-92d3-7352d1d78810" />
 
 # 筋トレ✖️Tech
 ## 筋トレ初心者でも継続できるサポートを！！
